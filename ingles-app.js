@@ -157,14 +157,14 @@
     });
     $$('.nav-item').forEach(btn => btn.classList.toggle('active', btn.dataset.view === name));
     const titles = {
-      dashboard:['Panel principal','Tu ruta para aprender inglés paso a paso.'],
-      learning:['Mi aprendizaje','Estudia la lección, practica y aprueba la evaluación.'],
-      levels:['Niveles de inglés','Explora los 5 niveles y sus lecciones.'],
-      daily:['Práctica diaria','Unos minutos al día hacen la diferencia.'],
-      vocab:['Vocabulario','Repasa y escucha palabras con tarjetas.'],
-      conversations:['Conversaciones','Practica diálogos de situaciones reales.'],
-      evaluations:['Evaluaciones','Comprueba lo que has aprendido.'],
-      progress:['Mi progreso','Mira tu avance y lo que necesitas reforzar.']
+      dashboard:['Inicio','Sigue estos pasos fáciles para aprender inglés.'],
+      learning:['Lección','Lee la explicación, mira ejemplos y luego responde los ejercicios.'],
+      levels:['Niveles','Empieza en el Nivel 1 y avanza paso a paso.'],
+      daily:['Práctica de hoy','Haz una actividad corta cada día.'],
+      vocab:['Palabras','Aprende palabras nuevas con tarjetas y audio.'],
+      conversations:['Conversaciones','Practica frases útiles para la vida real.'],
+      evaluations:['Evaluaciones','Responde las preguntas para ver cuánto aprendiste.'],
+      progress:['Mi progreso','Aquí puedes ver cuánto has avanzado.']
     };
     const t = titles[name] || ['Aprende Inglés',''];
     $('viewTitle').textContent = t[0];

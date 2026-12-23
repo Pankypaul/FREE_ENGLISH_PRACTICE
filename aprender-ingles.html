@@ -13,15 +13,15 @@
         <div class="brand-mark">EN</div>
         <div>
           <h1>Aprende Inglés</h1>
-          <p>De cero a avanzado</p>
+          <p>Aprende paso a paso</p>
         </div>
       </div>
       <nav class="side-nav" id="sideNav">
-        <button class="nav-item active" data-view="dashboard"><span class="nav-icon">🏠</span>Panel principal</button>
-        <button class="nav-item" data-view="learning"><span class="nav-icon">📚</span>Mi aprendizaje</button>
+        <button class="nav-item active" data-view="dashboard"><span class="nav-icon">🏠</span>Inicio</button>
+        <button class="nav-item" data-view="learning"><span class="nav-icon">📚</span>Lecciones</button>
         <button class="nav-item" data-view="levels"><span class="nav-icon">🧭</span>Niveles</button>
-        <button class="nav-item" data-view="daily"><span class="nav-icon">📅</span>Práctica diaria</button>
-        <button class="nav-item" data-view="vocab"><span class="nav-icon">🃏</span>Vocabulario</button>
+        <button class="nav-item" data-view="daily"><span class="nav-icon">📅</span>Práctica de hoy</button>
+        <button class="nav-item" data-view="vocab"><span class="nav-icon">🃏</span>Palabras</button>
         <button class="nav-item" data-view="conversations"><span class="nav-icon">💬</span>Conversaciones</button>
         <button class="nav-item" data-view="evaluations"><span class="nav-icon">📝</span>Evaluaciones</button>
         <button class="nav-item" data-view="progress"><span class="nav-icon">📈</span>Mi progreso</button>
@@ -36,17 +36,27 @@
       <header class="topbar">
         <button class="mobile-menu" id="mobileMenuBtn">☰</button>
         <div class="topbar-title">
-          <h2 id="viewTitle">Panel principal</h2>
-          <p id="viewSubtitle">Tu ruta para aprender inglés paso a paso.</p>
+          <h2 id="viewTitle">Inicio</h2>
+          <p id="viewSubtitle">Sigue estos pasos fáciles para aprender inglés.</p>
         </div>
         <div class="topbar-actions">
-          <div class="pill">Nivel: <strong id="topLevel">1</strong></div>
+          <div class="pill">Nivel actual: <strong id="topLevel">1</strong></div>
           <div class="pill">Puntos: <strong id="topPoints">0</strong></div>
         </div>
       </header>
 
       <!-- DASHBOARD -->
       <section class="view active" id="view-dashboard">
+        <div class="help-box">
+          <h3>Cómo usar esta página (muy fácil)</h3>
+          <ol>
+            <li><strong>Paso 1:</strong> Presiona el botón grande <strong>"▶ Continuar lección"</strong>.</li>
+            <li><strong>Paso 2:</strong> Lee la explicación y mira los ejemplos.</li>
+            <li><strong>Paso 3:</strong> Responde los ejercicios.</li>
+            <li><strong>Paso 4:</strong> Haz la evaluación. Con <strong>80%</strong> pasas a la siguiente lección.</li>
+          </ol>
+          <p class="muted" style="margin:10px 0 0;">Consejo: usa los botones 🔊 para escuchar la pronunciación.</p>
+        </div>
         <div class="grid-4">
           <div class="stat-card"><div class="stat-label">Lecciones completadas</div><div class="stat-value" id="dashCompleted">0</div><div class="stat-sub">de 50 lecciones</div></div>
           <div class="stat-card"><div class="stat-label">Progreso total</div><div class="stat-value" id="dashPercent">0%</div><div class="stat-sub">sigue así</div></div>
@@ -57,13 +67,13 @@
         <div class="grid-2">
           <div class="card">
             <div class="card-head">
-              <h3>Continuar aprendiendo</h3>
+              <h3>¿Qué sigue?</h3>
               <span class="badge" id="nextLessonBadge">Nivel 1</span>
             </div>
             <p class="muted" id="nextLessonName">Pronombres personales</p>
             <p id="nextLessonObjective" class="objective-text">Identificar y usar los pronombres personales en inglés.</p>
             <div class="progress-wrap"><div class="progress-bar"><div class="progress-fill" id="nextLessonLevelProgress" style="width:0%"></div></div><span class="progress-label" id="nextLessonLevelLabel">0% del nivel</span></div>
-            <button class="btn" id="continueBtn">Continuar lección</button>
+            <button class="btn btn-big" id="continueBtn">▶ Continuar lección</button>
           </div>
           <div class="card">
             <div class="card-head">
@@ -77,14 +87,14 @@
               <li><span class="check-dot"></span>1 conversación corta</li>
               <li><span class="check-dot"></span>1 ejercicio de traducción</li>
             </ul>
-            <button class="btn secondary" id="goDailyBtn">Ir a práctica diaria</button>
+            <button class="btn secondary btn-big" id="goDailyBtn">📅 Ir a práctica de hoy</button>
           </div>
         </div>
 
         <div class="card">
           <div class="card-head">
-            <h3>Ruta por niveles</h3>
-            <p class="muted">Avanza paso a paso. Cada nivel se desbloquea al completar el anterior.</p>
+            <h3>Tu camino de aprendizaje</h3>
+            <p class="muted">Empieza en el Nivel 1. Cuando termines un nivel, se abre el siguiente.</p>
           </div>
           <div class="levels-overview" id="levelsOverview"></div>
         </div>
@@ -150,8 +160,8 @@
               <div class="content-block">
                 <div class="practice-head">
                   <div>
-                    <h4>Ejercicios de la lección</h4>
-                    <p class="muted">Responde para practicar. La evaluación final desbloquea la siguiente lección con 80% o más.</p>
+                    <h4>Ejercicios de práctica</h4>
+                    <p class="muted">Practica aquí. No pasa nada si te equivocas. La evaluación final desbloquea la siguiente lección con 80% o más.</p>
                   </div>
                   <div class="practice-score">Aciertos: <strong id="lessonPracticeScore">0</strong>/<span id="lessonPracticeTotal">0</span></div>
                 </div>
@@ -162,8 +172,8 @@
                 <p class="muted">Responde todas las preguntas y presiona "Calificar evaluación". Mínimo para aprobar: <strong id="passThresholdLabel">80%</strong>.</p>
                 <div id="lessonQuiz" class="exercise-list"></div>
                 <div class="eval-actions">
-                  <button class="btn" id="gradeLessonBtn">Calificar evaluación</button>
-                  <button class="btn secondary" id="retryLessonBtn">Reintentar</button>
+                  <button class="btn btn-big" id="gradeLessonBtn">✅ Calificar evaluación</button>
+                  <button class="btn secondary" id="retryLessonBtn">🔁 Intentar otra vez</button>
                 </div>
                 <div id="lessonQuizResult" class="result-banner" style="display:none;"></div>
               </div>
@@ -192,7 +202,7 @@
         <div class="grid-2">
           <div class="card">
             <div class="card-head"><h3>Práctica diaria</h3><span class="badge badge-warm" id="dailyDate"></span></div>
-            <p class="muted">Completa tu rutina de hoy. Se actualiza cada día.</p>
+            <p class="muted">Haz estas actividades cortas todos los días. Solo toma unos minutos.</p>
             <div class="daily-progress"><div class="progress-bar"><div class="progress-fill" id="dailyProgressFill" style="width:0%"></div></div><span class="progress-label" id="dailyProgressLabel">0/5 actividades</span></div>
             <div id="dailyTasks" class="daily-tasks"></div>
           </div>
@@ -316,7 +326,7 @@
               <label>Lección:
                 <select id="evalLessonSelect"></select>
               </label>
-              <button class="btn" id="startEvalBtn">Iniciar evaluación</button>
+              <button class="btn" id="startEvalBtn">▶ Iniciar evaluación</button>
             </div>
             <div class="setting-row">
               <label for="passThreshold">Porcentaje mínimo de aprobación:</label>

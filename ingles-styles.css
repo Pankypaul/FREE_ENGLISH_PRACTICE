@@ -276,3 +276,69 @@ button { font: inherit; }
   .levels-overview { grid-template-columns:1fr; }
   .flash-word { font-size:1.9rem; }
 }
+
+/* ====== Accessibility / all-ages improvements ====== */
+html { font-size: 18px; }
+body { line-height: 1.6; }
+p, li, td, th, button, input, select, label { font-size: 1rem; }
+.topbar-title h2 { font-size: 2rem; }
+.card-head h3, .content-block h4, .lesson-main h3 { line-height: 1.3; }
+.card-head h3 { font-size: 1.35rem; }
+.muted { color: #5f6f85; font-size: 1rem; }
+.btn { padding: 14px 22px; font-size: 1rem; border-radius: 12px; min-height: 48px; }
+.btn-big { padding: 16px 24px; font-size: 1.05rem; width: 100%; max-width: 320px; }
+.nav-item { padding: 14px 14px; font-size: 1rem; min-height: 48px; }
+.nav-icon { font-size: 1.2rem; }
+.pill { font-size: 1rem; padding: 12px 16px; }
+.stat-value { font-size: 2.1rem; }
+.stat-label, .stat-sub { font-size: 0.95rem; }
+.level-card p, .lesson-item .li-meta, .task-sub, .lc-meta { font-size: 0.92rem; }
+.ltab { padding: 12px 16px; font-size: 1rem; min-height: 48px; }
+.exercise .ex-opt { padding: 14px 14px; font-size: 1rem; min-height: 48px; }
+.exercise input[type="text"], .exercise textarea, .vocab-toolbar select, .vocab-toolbar input, .eval-controls select, .setting-row input, .search-input {
+  font-size: 1rem; padding: 14px 14px; min-height: 48px;
+}
+.flashcard { min-height: 300px; }
+.flash-word { font-size: 2.8rem; }
+.flash-translation { font-size: 1.8rem; }
+.flash-hint { font-size: 1rem; }
+.example-list li, .bullet-list li, .formula-list li { font-size: 1rem; margin-bottom: 10px; }
+.trans-en { font-size: 1.08rem; }
+.trans-es { font-size: 1rem; }
+.result-banner { font-size: 1rem; padding: 16px 18px; }
+.vocab-table th, .vocab-table td { padding: 14px 10px; font-size: 0.98rem; }
+.icon-btn { padding: 10px 12px; font-size: 0.95rem; min-height: 44px; }
+.checklist li { font-size: 1rem; padding: 12px 0; }
+.conv-item { padding: 14px; }
+.chat-en { font-size: 1.05rem; }
+.chat-es { font-size: 0.98rem; }
+/* clearer focus */
+button:focus-visible, input:focus-visible, select:focus-visible, .flashcard:focus-visible, .nav-item:focus-visible, .ltab:focus-visible, .ex-opt:focus-visible {
+  outline: 3px solid #9fb2ff; outline-offset: 2px;
+}
+/* helpful step box */
+.help-box { background:#f7faff; border:1px solid #dbe7ff; border-radius:14px; padding:16px 18px; margin-bottom:18px; }
+.help-box h3 { margin:0 0 8px; color:#2f45a3; font-size:1.2rem; }
+.help-box ol { margin:0; padding-left:20px; }
+.help-box li { margin-bottom:6px; }
+
+/* make sidebar clearer */
+.brand h1 { font-size: 1.35rem; }
+.brand p { font-size: 0.95rem; }
+.sidebar { width: 290px; }
+
+/* mobile improvements */
+@media (max-width: 800px) {
+  html { font-size: 17px; }
+  .main { padding: 14px; }
+  .card { padding: 18px; }
+  .topbar-title h2 { font-size: 1.7rem; }
+  .btn-big { max-width: none; }
+  .flash-word { font-size: 2.2rem; }
+  .mobile-menu { min-height:48px; min-width:48px; font-size:1.4rem; }
+}
+@media (max-width: 520px) {
+  html { font-size: 16px; }
+  .stat-value { font-size: 1.8rem; }
+  .flashcard { min-height: 240px; padding: 24px 16px; }
+}
